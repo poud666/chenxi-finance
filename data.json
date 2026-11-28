@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-28T11:22:23.429997+00:00",
-  "updated_at_cn": "2026-11-28 19:22:23",
+  "updated_at": "2026-11-28T19:07:15.259123+00:00",
+  "updated_at_cn": "2026-11-29 03:07:15",
   "indicators": [
     {
       "name": "VIX",
@@ -52,8 +52,8 @@
       "name": "MOVE",
       "name_cn": "债券波动率",
       "sub": "美债隐含波动率",
-      "value": 95.295,
-      "change": -2.575,
+      "value": 95.2952,
+      "change": -2.5748,
       "change_pct": -2.63,
       "unit": "",
       "status": "ok",
@@ -140,9 +140,9 @@
       "name": "DXY",
       "name_cn": "美元指数",
       "sub": "美元强弱",
-      "value": 104.014,
-      "change": 1.824,
-      "change_pct": 1.78,
+      "value": 104.035,
+      "change": 1.845,
+      "change_pct": 1.81,
       "unit": "",
       "status": "ok",
       "desc": "美元对一篮子主要货币的强弱。走强意味着全球流动性收紧、新兴市场承压。<b>>107 流动性紧张</b>。",
