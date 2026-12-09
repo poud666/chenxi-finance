@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-08T17:03:58.003650+00:00",
-  "updated_at_cn": "2026-12-09 01:03:58",
+  "updated_at": "2026-12-09T02:30:26.148259+00:00",
+  "updated_at_cn": "2026-12-09 10:30:26",
   "indicators": [
     {
       "name": "VIX",
       "name_cn": "恐慌指数",
       "sub": "标普500隐含波动率",
-      "value": 22.78,
-      "change": -2.86,
-      "change_pct": -11.15,
+      "value": 21.83,
+      "change": -3.81,
+      "change_pct": -14.86,
       "unit": "",
       "status": "ok",
       "desc": "标普 500 未来 30 天的隐含波动率。数值越高，市场越恐慌。<b>>25 紧张 · >30 恐慌</b>。",
@@ -43,16 +43,16 @@
         18.46,
         21.67,
         23.26,
-        22.78
+        21.83
       ]
     },
     {
       "name": "MOVE",
       "name_cn": "债券波动率",
       "sub": "美债隐含波动率",
-      "value": 95.6902,
-      "change": 2.9202,
-      "change_pct": 3.15,
+      "value": 93.5121,
+      "change": 0.7421,
+      "change_pct": 0.8,
       "unit": "",
       "status": "ok",
       "desc": "\"债券版 VIX\"。美债利率的预期波动率，常先于股市预警系统性风险。<b>>120 紧张 · >150 危险</b>。",
@@ -85,18 +85,18 @@
         92.72,
         90.43,
         94.25,
-        95.6902
+        93.5121
       ]
     },
     {
       "name": "10Y",
       "name_cn": "美债收益率",
       "sub": "10年期",
-      "value": 4.985,
-      "change": 0.126,
-      "change_pct": 2.59,
+      "value": 5.004,
+      "change": 0.145,
+      "change_pct": 2.98,
       "unit": "%",
-      "status": "warn",
+      "status": "alert",
       "desc": "全球资产定价的\"无风险锚\"。上升压制股市估值，尤其是科技股。<b>>4.8% 关键 · >5% 警报</b>。",
       "category": "tier1",
       "threshold": {
@@ -128,16 +128,16 @@
         5.076,
         5.022,
         5.004,
-        4.985
+        5.004
       ]
     },
     {
       "name": "DXY",
       "name_cn": "美元指数",
       "sub": "美元强弱",
-      "value": 104.677,
-      "change": 3.027,
-      "change_pct": 2.98,
+      "value": 104.732,
+      "change": 3.082,
+      "change_pct": 3.03,
       "unit": "",
       "status": "ok",
       "desc": "美元对一篮子主要货币的强弱。走强意味着全球流动性收紧、新兴市场承压。<b>>107 流动性紧张</b>。",
@@ -171,14 +171,15 @@
         105.04,
         104.9,
         104.64,
-        104.677
+        104.74,
+        104.732
       ]
     },
     {
       "name": "10Y-2Y",
       "name_cn": "期限利差",
       "sub": "10年-2年美债",
-      "value": 0.738,
+      "value": 0.757,
       "change": null,
       "change_pct": null,
       "unit": "%",
@@ -199,9 +200,9 @@
       "name": "S&P 500",
       "name_cn": "标普500",
       "sub": "美股大盘",
-      "value": 7235.7,
-      "change": -141.16,
-      "change_pct": -1.91,
+      "value": 7257.08,
+      "change": -119.78,
+      "change_pct": -1.62,
       "unit": "",
       "status": "ok",
       "desc": "美股最具代表性的指数，由 500 家大公司组成。<b>跌破 200 日均线</b>通常预示中期趋势转弱。",
@@ -228,16 +229,16 @@
         7405.98,
         7297.0698,
         7222.54,
-        7235.7002
+        7257.0801
       ]
     },
     {
       "name": "NDX",
       "name_cn": "纳指100",
       "sub": "科技大盘",
-      "value": 26585.58,
-      "change": -404.41,
-      "change_pct": -1.5,
+      "value": 26691.377,
+      "change": -298.613,
+      "change_pct": -1.11,
       "unit": "",
       "status": "ok",
       "desc": "纳斯达克 100 指数，科技股权重高。对利率最敏感，是风险偏好的晴雨表。",
@@ -264,7 +265,7 @@
         27610.9902,
         26895.3906,
         26454.1797,
-        26585.5801
+        26691.377
       ]
     },
     {
@@ -289,9 +290,9 @@
       "name": "KBW",
       "name_cn": "银行指数",
       "sub": "大型银行",
-      "value": 157.7093,
-      "change": -12.6007,
-      "change_pct": -7.4,
+      "value": 159.0792,
+      "change": -11.2308,
+      "change_pct": -6.59,
       "unit": "",
       "status": "ok",
       "desc": "美国 24 家大型银行股的加权指数。<b>大幅跑输标普</b>常预示银行业承压（如 2023 年硅谷银行事件）。",
@@ -318,16 +319,16 @@
         162.67,
         160.95,
         159.06,
-        157.7093
+        159.0792
       ]
     },
     {
       "name": "KRE",
       "name_cn": "区域银行",
       "sub": "ETF",
-      "value": 65.11,
-      "change": -7.09,
-      "change_pct": -9.82,
+      "value": 65.63,
+      "change": -6.57,
+      "change_pct": -9.1,
       "unit": "",
       "status": "ok",
       "desc": "中小银行 ETF。<b>对利率和商业地产暴露最大</b>，是地方性银行危机的先行指标。",
@@ -354,16 +355,16 @@
         67.02,
         66.77,
         65.72,
-        65.11
+        65.63
       ]
     },
     {
       "name": "XLF",
       "name_cn": "金融业 ETF",
       "sub": "大型金融股",
-      "value": 56.0,
-      "change": -1.16,
-      "change_pct": -2.03,
+      "value": 56.37,
+      "change": -0.79,
+      "change_pct": -1.38,
       "unit": "",
       "status": "ok",
       "desc": "标普金融板块 ETF，覆盖大行、保险、券商。<b>持续跑输大盘</b>反映金融压力。",
@@ -390,16 +391,16 @@
         56.6,
         56.45,
         56.25,
-        56.0
+        56.37
       ]
     },
     {
       "name": "SKEW",
       "name_cn": "尾部风险",
       "sub": "CBOE SKEW 指数",
-      "value": 146.93,
-      "change": -6.62,
-      "change_pct": -4.31,
+      "value": 145.27,
+      "change": -8.28,
+      "change_pct": -5.39,
       "unit": "",
       "status": "ok",
       "desc": "衡量标普 500 极端下跌的风险溢价。<b>>145 警惕</b>：期权市场为黑天鹅事件支付高溢价。100 = 正态分布。",
@@ -432,16 +433,17 @@
         152.8,
         155.07,
         152.23,
-        146.93
+        146.93,
+        145.27
       ]
     },
     {
       "name": "VVIX",
       "name_cn": "VIX 的 VIX",
       "sub": "波动率的波动率",
-      "value": 104.97,
-      "change": -16.97,
-      "change_pct": -13.92,
+      "value": 100.78,
+      "change": -21.16,
+      "change_pct": -17.35,
       "unit": "",
       "status": "ok",
       "desc": "VIX 本身的隐含波动率。<b>>130</b> 表示市场对 VIX 暴涨有预期，常先于 VIX 真正飙升。",
@@ -475,7 +477,7 @@
         88.18,
         101.44,
         105.57,
-        104.97
+        100.78
       ]
     },
     {
@@ -517,15 +519,16 @@
         26.46,
         26.46,
         30.33,
-        32.44
+        32.44,
+        30.5
       ]
     },
     {
       "name": "RSP/SPY",
       "name_cn": "市场广度",
       "sub": "等权 vs 市值加权",
-      "value": 2.4,
-      "change": 2.4,
+      "value": 2.29,
+      "change": 2.29,
       "change_pct": null,
       "unit": "%",
       "status": "ok",
@@ -537,11 +540,11 @@
       "name": "SPHB/SPLV",
       "name_cn": "风险偏好",
       "sub": "高Beta vs 低波动",
-      "value": -1.92,
-      "change": -1.92,
+      "value": -1.22,
+      "change": -1.22,
       "change_pct": null,
       "unit": "%",
-      "status": "warn",
+      "status": "ok",
       "desc": "高 Beta ETF 相对低波动 ETF 的日表现。<b>正值</b> = 资金愿意冒险；<b>大幅负值</b> = 避险情绪浓，向防御股切换。",
       "category": "tier3",
       "threshold": {}
@@ -567,57 +570,57 @@
         {
           "name": "通信",
           "sym": "XLC",
-          "change_pct": 6.16
-        },
-        {
-          "name": "必需消费",
-          "sym": "XLP",
-          "change_pct": 2.41
+          "change_pct": 6.66
         },
         {
           "name": "工业",
           "sym": "XLI",
-          "change_pct": 1.92
+          "change_pct": 2.52
+        },
+        {
+          "name": "必需消费",
+          "sym": "XLP",
+          "change_pct": 2.11
         },
         {
           "name": "能源",
           "sym": "XLE",
-          "change_pct": 1.53
+          "change_pct": 1.69
         },
         {
           "name": "公用事业",
           "sym": "XLU",
-          "change_pct": 1.52
+          "change_pct": 1.37
         },
         {
           "name": "医疗",
           "sym": "XLV",
-          "change_pct": 0.59
+          "change_pct": 0.16
         },
         {
           "name": "房地产",
           "sym": "XLRE",
-          "change_pct": 0.08
+          "change_pct": 0.16
         },
         {
           "name": "可选消费",
           "sym": "XLY",
-          "change_pct": -0.72
-        },
-        {
-          "name": "原材料",
-          "sym": "XLB",
-          "change_pct": -1.9
+          "change_pct": -0.33
         },
         {
           "name": "金融",
           "sym": "XLF",
-          "change_pct": -2.03
+          "change_pct": -1.38
+        },
+        {
+          "name": "原材料",
+          "sym": "XLB",
+          "change_pct": -1.58
         },
         {
           "name": "科技",
           "sym": "XLK",
-          "change_pct": -3.62
+          "change_pct": -3.15
         }
       ]
     },
@@ -625,9 +628,9 @@
       "name": "VNQ",
       "name_cn": "REIT 综合 ETF",
       "sub": "商业地产",
-      "value": 95.83,
-      "change": 0.1,
-      "change_pct": 0.1,
+      "value": 95.93,
+      "change": 0.2,
+      "change_pct": 0.21,
       "unit": "",
       "status": "ok",
       "desc": "美国 REITs 综合 ETF。<b>商业地产暴跌</b>会冲击区域银行资产质量，是系统性风险传导链关键一环。",
@@ -654,16 +657,16 @@
         95.72,
         96.64,
         96.25,
-        95.83
+        95.93
       ]
     },
     {
       "name": "IYR",
       "name_cn": "REIT ETF",
       "sub": "iShares 房地产",
-      "value": 101.529,
-      "change": -0.091,
-      "change_pct": -0.09,
+      "value": 101.68,
+      "change": 0.06,
+      "change_pct": 0.06,
       "unit": "",
       "status": "ok",
       "desc": "iShares 美国房地产 ETF，与 VNQ 互相印证。同步暴跌时警惕地产链系统性风险。",
@@ -690,16 +693,16 @@
         101.41,
         102.42,
         101.94,
-        101.5288
+        101.68
       ]
     },
     {
       "name": "ARCC",
       "name_cn": "BDC 龙头",
       "sub": "私募信贷",
-      "value": 18.615,
-      "change": -0.515,
-      "change_pct": -2.69,
+      "value": 18.53,
+      "change": -0.6,
+      "change_pct": -3.14,
       "unit": "",
       "status": "ok",
       "desc": "最大的 BDC（商业发展公司），是私募信贷市场的标杆。<b>影子银行</b>风险的先行指标。",
@@ -726,7 +729,7 @@
         19.13,
         19.09,
         18.79,
-        18.615
+        18.53
       ]
     }
   ],
@@ -734,7 +737,7 @@
     "name": "Fear & Greed",
     "name_cn": "恐慌贪婪指数",
     "sub": "CNN 综合情绪",
-    "value": 29.1,
+    "value": 30.7,
     "rating": "fear",
     "prev_close": 32.0,
     "prev_1_week": 32.5,
